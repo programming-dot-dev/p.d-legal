@@ -513,6 +513,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - lemmy.world
   - [economy@lemmy.world](https://programming.dev/c/economy@lemmy.world)
   - [europeanfederalists@lemmy.world](https://programming.dev/c/europeanfederalists@lemmy.world)
+  - [kagismallweb@lemmy.world](https://programming.dev/c/kagismallweb@lemmy.world)
   - [Settlements@lemmy.world](https://programming.dev/c/Settlements@lemmy.world)
   - [world_news@lemmy.world](https://programming.dev/c/world_news@lemmy.world)
 
