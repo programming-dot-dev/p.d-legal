@@ -493,6 +493,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - lemmy.bestiver.se
   - [hackernews@lemmy.bestiver.se](https://programming.dev/c/hackernews@lemmy.bestiver.se)
+  - [lobsters@lemmy.bestiver.se](https://programming.dev/c/lobsters@lemmy.bestiver.se)
 
 - lemmy.capebreton.social
   - [cybersecurity@lemmy.capebreton.social](https://programming.dev/c/cybersecurity@lemmy.capebreton.social)
