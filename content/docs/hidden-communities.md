@@ -491,6 +491,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [visionpro@lemmit.online](https://programming.dev/c/visionpro@lemmit.online)
   - [worldnews@lemmit.online](https://programming.dev/c/worldnews@lemmit.online)
 
+- lemmy.bestiver.se
+  - [hackernews@lemmy.bestiver.se](https://programming.dev/c/hackernews@lemmy.bestiver.se)
+
 - lemmy.capebreton.social
   - [cybersecurity@lemmy.capebreton.social](https://programming.dev/c/cybersecurity@lemmy.capebreton.social)
 
