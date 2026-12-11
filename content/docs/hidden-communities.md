@@ -399,6 +399,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - feddit.uk
   - [beds@feddit.uk](https://programming.dev/c/beds@feddit.uk)
   - [britishtelly@feddit.uk](https://programming.dev/c/britishtelly@feddit.uk)
+  - [buckinghamshire@feddit.uk](https://programming.dev/c/buckinghamshire@feddit.uk)
 
 - gearhead.town
   - [porsche@gearhead.town](https://programming.dev/c/porsche@gearhead.town)
