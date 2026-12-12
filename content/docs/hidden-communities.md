@@ -114,6 +114,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [bbcparadise@fedinsfw.app](https://programming.dev/c/bbcparadise@fedinsfw.app)
   - [bdsm@fedinsfw.app](https://programming.dev/c/bdsm@fedinsfw.app)
   - [blowjobs@fedinsfw.app](https://programming.dev/c/blowjobs@fedinsfw.app)
+  - [bluemoon@fedinsfw.app](https://programming.dev/c/bluemoon@fedinsfw.app)
   - [boobs@fedinsfw.app](https://programming.dev/c/boobs@fedinsfw.app)
   - [bustypetite@fedinsfw.app](https://programming.dev/c/bustypetite@fedinsfw.app)
   - [couplesgonewild@fedinsfw.app](https://programming.dev/c/couplesgonewild@fedinsfw.app)
