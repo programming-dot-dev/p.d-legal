@@ -136,6 +136,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [microblogs@fedinsfw.app](https://programming.dev/c/microblogs@fedinsfw.app)
   - [nsfwcommunitypromo@fedinsfw.app](https://programming.dev/c/nsfwcommunitypromo@fedinsfw.app)
   - [nsfwgif@fedinsfw.app](https://programming.dev/c/nsfwgif@fedinsfw.app)
+  - [NSFWHardcore@fedinsfw.app](https://programming.dev/c/NSFWHardcore@fedinsfw.app)
   - [porn@fedinsfw.app](https://programming.dev/c/porn@fedinsfw.app)
   - [pussy@fedinsfw.app](https://programming.dev/c/pussy@fedinsfw.app)
   - [redheads@fedinsfw.app](https://programming.dev/c/redheads@fedinsfw.app)
