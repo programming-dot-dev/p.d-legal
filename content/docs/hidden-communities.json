@@ -2,7 +2,8 @@
   "test": [
     "test@programming.dev",
     "test@lemmy.ml",
-    "test@sh.itjust.works"
+    "test@sh.itjust.works",
+    "test@Lemmy.zip"
   ],
   "spam": [
     "Fediverse@forum.wedistribute.org",

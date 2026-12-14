@@ -15,6 +15,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - lemmy.ml
   - [test@lemmy.ml](https://programming.dev/c/test@lemmy.ml)
 
+- Lemmy.zip
+  - [test@Lemmy.zip](https://programming.dev/c/test@Lemmy.zip)
+
 - programming.dev
   - [test@programming.dev](https://programming.dev/c/test@programming.dev)
 
