@@ -546,6 +546,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [ecosocial@news.abolish.capital](https://programming.dev/c/ecosocial@news.abolish.capital)
   - [latam@news.abolish.capital](https://programming.dev/c/latam@news.abolish.capital)
   - [pravda_news@news.abolish.capital](https://programming.dev/c/pravda_news@news.abolish.capital)
+  - [shorts@news.abolish.capital](https://programming.dev/c/shorts@news.abolish.capital)
   - [videos@news.abolish.capital](https://programming.dev/c/videos@news.abolish.capital)
 
 - quokk.au
