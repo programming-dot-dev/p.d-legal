@@ -135,6 +135,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [hotinfluencers@fedinsfw.app](https://programming.dev/c/hotinfluencers@fedinsfw.app)
   - [hotwife@fedinsfw.app](https://programming.dev/c/hotwife@fedinsfw.app)
   - [hugeboobs@fedinsfw.app](https://programming.dev/c/hugeboobs@fedinsfw.app)
+  - [humiliationcaptions@fedinsfw.app](https://programming.dev/c/humiliationcaptions@fedinsfw.app)
   - [lactation@fedinsfw.app](https://programming.dev/c/lactation@fedinsfw.app)
   - [memes@fedinsfw.app](https://programming.dev/c/memes@fedinsfw.app)
   - [microblogs@fedinsfw.app](https://programming.dev/c/microblogs@fedinsfw.app)
