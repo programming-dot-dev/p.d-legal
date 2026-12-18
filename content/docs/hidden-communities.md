@@ -503,6 +503,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [hackernews@lemmy.bestiver.se](https://programming.dev/c/hackernews@lemmy.bestiver.se)
   - [lobsters@lemmy.bestiver.se](https://programming.dev/c/lobsters@lemmy.bestiver.se)
 
+- lemmy.ca
+  - [keralalinux@lemmy.ca](https://programming.dev/c/keralalinux@lemmy.ca)
+
 - lemmy.capebreton.social
   - [cybersecurity@lemmy.capebreton.social](https://programming.dev/c/cybersecurity@lemmy.capebreton.social)
 
