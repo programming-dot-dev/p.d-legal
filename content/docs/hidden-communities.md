@@ -95,6 +95,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - lemmy.zip
   - [politicalcartoons@lemmy.zip](https://programming.dev/c/politicalcartoons@lemmy.zip)
+  - [US_Politics@lemmy.zip](https://programming.dev/c/US_Politics@lemmy.zip)
 
 - lemmygrad.ml
   - [asklemmygrad@lemmygrad.ml](https://programming.dev/c/asklemmygrad@lemmygrad.ml)
