@@ -424,6 +424,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [BigAnimeTiddies@piefed.zip](https://programming.dev/c/BigAnimeTiddies@piefed.zip)
 
 - reddthat.com
+  - [hairypussy@reddthat.com](https://programming.dev/c/hairypussy@reddthat.com)
   - [Hentai@reddthat.com](https://programming.dev/c/Hentai@reddthat.com)
   - [naturalvulva@reddthat.com](https://programming.dev/c/naturalvulva@reddthat.com)
   - [nikkensfw@reddthat.com](https://programming.dev/c/nikkensfw@reddthat.com)
