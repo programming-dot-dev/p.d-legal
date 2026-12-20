@@ -103,6 +103,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - lemmygrad.ml
   - [asklemmygrad@lemmygrad.ml](https://programming.dev/c/asklemmygrad@lemmygrad.ml)
   - [memes@lemmygrad.ml](https://programming.dev/c/memes@lemmygrad.ml)
+  - [shitultrassay@lemmygrad.ml](https://programming.dev/c/shitultrassay@lemmygrad.ml)
   - [ukraine_war_news@lemmygrad.ml](https://programming.dev/c/ukraine_war_news@lemmygrad.ml)
   - [us_news@lemmygrad.ml](https://programming.dev/c/us_news@lemmygrad.ml)
 
