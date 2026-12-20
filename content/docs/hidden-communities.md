@@ -93,6 +93,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [toiletpaperusa@lemmy.world](https://programming.dev/c/toiletpaperusa@lemmy.world)
   - [uspolitics@lemmy.world](https://programming.dev/c/uspolitics@lemmy.world)
 
+- lemmy.zip
+  - [politicalcartoons@lemmy.zip](https://programming.dev/c/politicalcartoons@lemmy.zip)
+
 - lemmygrad.ml
   - [asklemmygrad@lemmygrad.ml](https://programming.dev/c/asklemmygrad@lemmygrad.ml)
   - [memes@lemmygrad.ml](https://programming.dev/c/memes@lemmygrad.ml)
