@@ -62,6 +62,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [boycottus@lemmy.ca](https://programming.dev/c/boycottus@lemmy.ca)
   - [canadapolitics@lemmy.ca](https://programming.dev/c/canadapolitics@lemmy.ca)
   - [LeopardsAteMyFace@lemmy.ca](https://programming.dev/c/LeopardsAteMyFace@lemmy.ca)
+  - [ndp@lemmy.ca](https://programming.dev/c/ndp@lemmy.ca)
 
 - lemmy.dbzer0.com
   - [politicalmemes@lemmy.dbzer0.com](https://programming.dev/c/politicalmemes@lemmy.dbzer0.com)
