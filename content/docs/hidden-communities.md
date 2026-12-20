@@ -131,6 +131,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [fangmoe@ani.social](https://programming.dev/c/fangmoe@ani.social)
   - [gothmoe@ani.social](https://programming.dev/c/gothmoe@ani.social)
   - [kemonomoe@ani.social](https://programming.dev/c/kemonomoe@ani.social)
+  - [lewdanimegirls@ani.social](https://programming.dev/c/lewdanimegirls@ani.social)
   - [meganemoe@ani.social](https://programming.dev/c/meganemoe@ani.social)
   - [midriffmoe@ani.social](https://programming.dev/c/midriffmoe@ani.social)
   - [militarymoe@ani.social](https://programming.dev/c/militarymoe@ani.social)
