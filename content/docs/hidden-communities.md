@@ -188,6 +188,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - lemmy.blahaj.zone
   - [blahajhentai@lemmy.blahaj.zone](https://programming.dev/c/blahajhentai@lemmy.blahaj.zone)
+  - [rule34gay@lemmy.blahaj.zone](https://programming.dev/c/rule34gay@lemmy.blahaj.zone)
   - [transhentai@lemmy.blahaj.zone](https://programming.dev/c/transhentai@lemmy.blahaj.zone)
   - [transyiff@lemmy.blahaj.zone](https://programming.dev/c/transyiff@lemmy.blahaj.zone)
 
