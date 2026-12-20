@@ -74,6 +74,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - lemmy.world
   - [antitrumpalliance@lemmy.world](https://programming.dev/c/antitrumpalliance@lemmy.world)
   - [conservative@lemmy.world](https://programming.dev/c/conservative@lemmy.world)
+  - [globalpolitics@lemmy.world](https://programming.dev/c/globalpolitics@lemmy.world)
   - [leopardsatemyface@lemmy.world](https://programming.dev/c/leopardsatemyface@lemmy.world)
   - [news@lemmy.world](https://programming.dev/c/news@lemmy.world)
   - [political_weirdos@lemmy.world](https://programming.dev/c/political_weirdos@lemmy.world)
