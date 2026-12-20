@@ -80,6 +80,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [leopardsatemyface@lemmy.world](https://programming.dev/c/leopardsatemyface@lemmy.world)
   - [news@lemmy.world](https://programming.dev/c/news@lemmy.world)
   - [political_weirdos@lemmy.world](https://programming.dev/c/political_weirdos@lemmy.world)
+  - [politicalhumor@lemmy.world](https://programming.dev/c/politicalhumor@lemmy.world)
   - [politicalmemes@lemmy.world](https://programming.dev/c/politicalmemes@lemmy.world)
   - [politicalvideos@lemmy.world](https://programming.dev/c/politicalvideos@lemmy.world)
   - [politics@lemmy.world](https://programming.dev/c/politics@lemmy.world)
