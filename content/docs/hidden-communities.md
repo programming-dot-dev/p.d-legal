@@ -119,6 +119,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - sopuli.xyz
   - [politicalvideos@sopuli.xyz](https://programming.dev/c/politicalvideos@sopuli.xyz)
 
+- thelemmy.club
+  - [geopolitics@thelemmy.club](https://programming.dev/c/geopolitics@thelemmy.club)
+
 ### NSFW
 
 - ani.social
