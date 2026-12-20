@@ -74,6 +74,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [usa@lemmy.ml](https://programming.dev/c/usa@lemmy.ml)
   - [worldnews@lemmy.ml](https://programming.dev/c/worldnews@lemmy.ml)
 
+- lemmy.today
+  - [Conservative2@lemmy.today](https://programming.dev/c/Conservative2@lemmy.today)
+
 - lemmy.world
   - [antitrumpalliance@lemmy.world](https://programming.dev/c/antitrumpalliance@lemmy.world)
   - [conservative@lemmy.world](https://programming.dev/c/conservative@lemmy.world)
