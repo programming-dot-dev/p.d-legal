@@ -43,6 +43,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - feddit.org
   - [conservative2@feddit.org](https://programming.dev/c/conservative2@feddit.org)
+  - [europepolitics@feddit.org](https://programming.dev/c/europepolitics@feddit.org)
 
 - feddit.uk
   - [uk_politics@feddit.uk](https://programming.dev/c/uk_politics@feddit.uk)
