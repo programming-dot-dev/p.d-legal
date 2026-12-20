@@ -126,6 +126,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - ani.social
   - [cybermoe@ani.social](https://programming.dev/c/cybermoe@ani.social)
+  - [downblouse@ani.social](https://programming.dev/c/downblouse@ani.social)
   - [episode_discussion@ani.social](https://programming.dev/c/episode_discussion@ani.social)
   - [fangmoe@ani.social](https://programming.dev/c/fangmoe@ani.social)
   - [gothmoe@ani.social](https://programming.dev/c/gothmoe@ani.social)
