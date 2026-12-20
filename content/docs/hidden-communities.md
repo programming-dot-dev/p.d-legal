@@ -388,6 +388,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - communick.news
   - [emacs@communick.news](https://programming.dev/c/emacs@communick.news)
 
+- coves.social
+  - [nba@coves.social](https://programming.dev/c/nba@coves.social)
+
 - crust.piefed.social
   - [nintendo_news@crust.piefed.social](https://programming.dev/c/nintendo_news@crust.piefed.social)
 
