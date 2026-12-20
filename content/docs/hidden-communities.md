@@ -186,6 +186,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [lesbians@lemmit.online](https://programming.dev/c/lesbians@lemmit.online)
   - [nsfw_caption@lemmit.online](https://programming.dev/c/nsfw_caption@lemmit.online)
   - [retroussetits@lemmit.online](https://programming.dev/c/retroussetits@lemmit.online)
+  - [rule34@lemmit.online](https://programming.dev/c/rule34@lemmit.online)
   - [taboocaptions@lemmit.online](https://programming.dev/c/taboocaptions@lemmit.online)
   - [tiktokthots@lemmit.online](https://programming.dev/c/tiktokthots@lemmit.online)
 
