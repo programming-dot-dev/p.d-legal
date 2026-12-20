@@ -102,6 +102,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 - sh.itjust.works
   - [ZionistViolenceMonitor@sh.itjust.works](https://programming.dev/c/ZionistViolenceMonitor@sh.itjust.works)
 
+- sopuli.xyz
+  - [politicalvideos@sopuli.xyz](https://programming.dev/c/politicalvideos@sopuli.xyz)
+
 ### NSFW
 
 - ani.social
