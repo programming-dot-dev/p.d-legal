@@ -408,6 +408,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [stable_diffusion@nsfwaiclub.com](https://programming.dev/c/stable_diffusion@nsfwaiclub.com)
   - [threesome@nsfwaiclub.com](https://programming.dev/c/threesome@nsfwaiclub.com)
 
+- pawb.social
+  - [fursuitsex@pawb.social](https://programming.dev/c/fursuitsex@pawb.social)
+
 - piefed.world
   - [nsfwfunny@piefed.world](https://programming.dev/c/nsfwfunny@piefed.world)
 
