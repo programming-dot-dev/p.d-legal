@@ -210,6 +210,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [medigore@lemmy.world](https://programming.dev/c/medigore@lemmy.world)
   - [nikke@lemmy.world](https://programming.dev/c/nikke@lemmy.world)
   - [nsfw@lemmy.world](https://programming.dev/c/nsfw@lemmy.world)
+  - [nsfw_gif@lemmy.world](https://programming.dev/c/nsfw_gif@lemmy.world)
   - [nsfwcyoa@lemmy.world](https://programming.dev/c/nsfwcyoa@lemmy.world)
   - [oldenSMUT@lemmy.world](https://programming.dev/c/oldenSMUT@lemmy.world)
   - [pussy@lemmy.world](https://programming.dev/c/pussy@lemmy.world)
