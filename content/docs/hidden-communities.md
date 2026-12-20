@@ -414,6 +414,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [fursuitsex@pawb.social](https://programming.dev/c/fursuitsex@pawb.social)
   - [lyiff@pawb.social](https://programming.dev/c/lyiff@pawb.social)
   - [yiff@pawb.social](https://programming.dev/c/yiff@pawb.social)
+  - [YiffCrossdressing@pawb.social](https://programming.dev/c/YiffCrossdressing@pawb.social)
 
 - piefed.world
   - [nsfwfunny@piefed.world](https://programming.dev/c/nsfwfunny@piefed.world)
