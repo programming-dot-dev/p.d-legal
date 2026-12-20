@@ -188,6 +188,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
 
 - lemmy.world
   - [asklemmynsfw@lemmy.world](https://programming.dev/c/asklemmynsfw@lemmy.world)
+  - [bdsm@lemmy.world](https://programming.dev/c/bdsm@lemmy.world)
   - [bigboobs@lemmy.world](https://programming.dev/c/bigboobs@lemmy.world)
   - [boobbounce@lemmy.world](https://programming.dev/c/boobbounce@lemmy.world)
   - [cosplaybabes@lemmy.world](https://programming.dev/c/cosplaybabes@lemmy.world)
