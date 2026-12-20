@@ -186,6 +186,9 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [taboocaptions@lemmit.online](https://programming.dev/c/taboocaptions@lemmit.online)
   - [tiktokthots@lemmit.online](https://programming.dev/c/tiktokthots@lemmit.online)
 
+- lemmy.blahaj.zone
+  - [transyiff@lemmy.blahaj.zone](https://programming.dev/c/transyiff@lemmy.blahaj.zone)
+
 - lemmy.world
   - [asklemmynsfw@lemmy.world](https://programming.dev/c/asklemmynsfw@lemmy.world)
   - [bdsm@lemmy.world](https://programming.dev/c/bdsm@lemmy.world)
