@@ -589,6 +589,7 @@ Users can subscribe to a hidden community to remove the hidden effect status of 
   - [world_news@lemmy.world](https://programming.dev/c/world_news@lemmy.world)
 
 - lemmy.zip
+  - [cryptonews@lemmy.zip](https://programming.dev/c/cryptonews@lemmy.zip)
   - [gaming@lemmy.zip](https://programming.dev/c/gaming@lemmy.zip)
 
 - lemy.nl
